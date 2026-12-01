@@ -1,468 +1,91 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Siddharth Kumar Bhagat · Full-Stack Engineer</title>
-  <meta name="description"
-    content="Siddharth Kumar Bhagat — final-year B.Tech CSE student and full-stack engineer building with React, TypeScript, Node.js, PostgreSQL and LLMs.">
+  <title>Siddharth Kumar Bhagat · Full-stack Developer</title>
+  <meta name="description" content="Siddharth Kumar Bhagat builds web, mobile and AI products. Explore FedHealth, KhataGST, Smart Interview Assistant, and his engineering experience.">
   <meta name="author" content="Siddharth Kumar Bhagat">
-  <meta name="theme-color" content="#0e0e11">
+  <meta name="theme-color" content="#101014">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Siddharth Kumar Bhagat · Full-Stack Engineer">
-  <meta property="og:description"
-    content="Full-stack products end to end: React and TypeScript on the front, Node.js and PostgreSQL on the back, with LLM features where they solve a real problem.">
-  <link rel="icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0e11'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23ededf0'%3ES%3C/text%3E%3C/svg%3E">
+  <link rel="canonical" href="https://portfolio1-btw-itz-sids-projects.vercel.app/">
+  <meta property="og:url" content="https://portfolio1-btw-itz-sids-projects.vercel.app/">
+  <meta property="og:title" content="Siddharth Kumar Bhagat · Ideas into working products">
+  <meta property="og:description" content="Full-stack development, applied AI, and the details that make software work. Explore my projects, experience, and resume.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23c4b5fd'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia' font-size='42' fill='%23101014'%3Es%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script>
-    document.documentElement.classList.add("js");
-    (function () {
-      var t = localStorage.getItem("theme");
-      document.documentElement.setAttribute("data-theme", t === "light" ? "light" : "dark");
-    })();
-  </script>
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('theme') === 'light' ? 'light' : 'dark'; } catch (_) {}</script>
 </head>
-
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
-
   <header class="nav" id="nav">
-    <div class="nav-inner">
-      <a href="#top" class="nav-logo" aria-label="Home">
-        <span class="logo-mark">S</span>
-        Siddharth
-      </a>
+    <div class="container nav-inner">
+      <a href="#top" class="nav-logo" aria-label="Siddharth, home"><span class="logo-mark">s.</span><span>siddharth<span class="logo-suffix"> / developer</span></span></a>
       <div class="nav-right">
-        <nav aria-label="Primary">
-          <ul class="nav-links" id="navLinks">
-            <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Work</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#education">About</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="Siddharth_Kumar_Bhagat_Resume.pdf" class="nav-resume" target="_blank" rel="noopener">Resume</a></li>
-          </ul>
-        </nav>
-        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme">
-          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M21 14.5A8.5 8.5 0 1 1 9.5 3 7 7 0 0 0 21 14.5z" />
-          </svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="12" cy="12" r="4" />
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
-          </svg>
-        </button>
-        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
-          <span></span><span></span>
-        </button>
+        <nav aria-label="Primary"><ul class="nav-links" id="navLinks"><li><a href="#projects">Work</a></li><li><a href="#experience">Experience</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+        <a class="nav-resume" href="Siddharth_Kumar_Bhagat_Resume_CGPA.pdf" target="_blank" rel="noopener">Resume <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 17v4h14v-4"/></svg></a>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
       </div>
     </div>
   </header>
-
   <main id="main">
-
-    <section class="hero" id="top">
-      <div class="hero-bg" aria-hidden="true"><span></span><span></span><span></span></div>
-      <div class="container hero-grid">
-        <div>
-          <div class="avail-card" role="status">
-            <div class="avail-live">
-              <span class="status-dot" aria-hidden="true"></span>
-              <span class="avail-live-label">Available</span>
-            </div>
-            <div class="avail-divider" aria-hidden="true"></div>
-            <div class="avail-copy">
-              <strong>Open to full-time SDE roles</strong>
-              <span>Graduating June 2027</span>
-            </div>
-          </div>
-          <h1 class="hero-name">Siddharth Kumar Bhagat</h1>
-          <p class="hero-role">Full-stack engineer who ships products <em>end to end.</em></p>
-          <p class="hero-summary">
-            Final-year B.Tech CSE student. React and TypeScript on the front, Node.js and PostgreSQL on the back,
-            and LLM features only where they solve a real problem. Currently interning at
-            <strong>Repeat AI</strong> and building <strong>KhataGST</strong>.
-          </p>
-          <div class="hero-actions">
-            <a href="Siddharth_Kumar_Bhagat_Resume.pdf" class="btn btn-primary" target="_blank" rel="noopener">
-              Download resume
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14" /></svg>
-            </a>
-            <a href="#projects" class="btn btn-ghost">See selected work</a>
-          </div>
-          <ul class="social" aria-label="Profiles">
-            <li>
-              <a href="https://github.com/btw-itz-sid" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true" class="fill">
-                  <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z" />
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://www.linkedin.com/in/siddharth-kumar-bhagat" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true" class="fill">
-                  <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" />
-                </svg>
-                LinkedIn
-              </a>
-            </li>
-            <li>
-              <a href="https://leetcode.com/u/btw_itzz_sid_/" target="_blank" rel="noopener">
-                <svg viewBox="0 0 24 24" aria-hidden="true" class="fill">
-                  <path d="M13.48 0a1.37 1.37 0 0 0-.96.44L7.12 6.22l-2.6 2.78a5.3 5.3 0 0 0-1.27 2.07 5.6 5.6 0 0 0-.2 2.3 5.3 5.3 0 0 0 1.49 3.13l4.36 4.36a5.4 5.4 0 0 0 7.65.03l2.6-2.6a1.37 1.37 0 1 0-1.94-1.94l-2.6 2.6a2.68 2.68 0 0 1-3.78-.02l-4.36-4.36a2.6 2.6 0 0 1-.03-3.67l2.6-2.79 5.4-5.78A1.37 1.37 0 0 0 13.48 0Zm-2.87 13.38a1.37 1.37 0 1 0 0 2.74h9.68a1.37 1.37 0 1 0 0-2.74h-9.68Z" />
-                </svg>
-                LeetCode
-              </a>
-            </li>
-          </ul>
-        </div>
-
-        <aside class="snapshot reveal" aria-label="Currently">
-          <div class="snapshot-head">
-            <div class="avatar" aria-hidden="true">S</div>
-            <div>
-              <p class="snapshot-name">Siddharth Kumar Bhagat</p>
-              <p class="snapshot-loc">Greater Noida, India</p>
-            </div>
-          </div>
-          <p class="snapshot-label">Right now</p>
-          <ul class="now-list">
-            <li>
-              <span class="now-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7" /></svg>
-              </span>
-              <div><strong>Intern, Repeat AI</strong>Buyer &amp; vendor apps, WhatsApp ordering bot</div>
-            </li>
-            <li>
-              <span class="now-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M7 8h10M7 12h6" /></svg>
-              </span>
-              <div><strong>Building KhataGST</strong>GST filing SaaS for Indian MSMEs</div>
-            </li>
-          </ul>
-          <ul class="snapshot-stats">
-            <li><span>70+</span>commits at Repeat AI</li>
-            <li><span>150+</span>LeetCode in Java</li>
-            <li><span>SIH</span>2025 qualifier</li>
-            <li><span>2027</span>B.Tech CSE</li>
-          </ul>
-        </aside>
+    <section class="hero container" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow intro">HEY, I'M SIDDHARTH KUMAR BHAGAT</p>
+        <h1>Ideas into<br>working <em>products.</em></h1>
+        <p class="hero-role">Full-stack developer. Curious by default.</p>
+        <p class="hero-summary">I build web, mobile, and AI products—from the first interface to the API and deployment. Final-year CSE student, previously an intern at <strong>Repeat AI</strong>.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#projects">Explore my work</a><a class="btn btn-outline" href="Siddharth_Kumar_Bhagat_Resume_CGPA.pdf" download="Siddharth_Kumar_Bhagat_Resume.pdf">Download resume <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 17v4h14v-4"/></svg></a></div>
+        <div class="hero-foot"><span class="availability"><span class="status-dot"></span>Open to SDE roles · 2027 graduate</span><span>Greater Noida, India</span></div>
       </div>
-    </section>
-
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Experience</p>
-          <h2 class="section-title">Where I’ve been shipping.</h2>
+      <aside class="build-board" aria-label="My development focus">
+        <div class="board-top"><span class="window-dots"><i></i><i></i><i></i></span><span>inside my workspace</span><span>⌘</span></div>
+        <div class="board-body"><div class="board-heading"><span class="mono">THE WAY I BUILD</span><span class="board-pill">End to end</span></div>
+          <div class="build-map" aria-hidden="true"><div class="map-orbit orbit-one"></div><div class="map-orbit orbit-two"></div><div class="map-core">s<span>.</span></div><span class="map-node node-ui">&lt;/&gt;<small>Interface</small></span><span class="map-node node-api">{ }<small>API &amp; data</small></span><span class="map-node node-ai">✳<small>Applied AI</small></span><span class="map-node node-ship">⌁<small>Deployment</small></span></div>
+          <div class="board-code"><span class="code-comment">// Make it useful. Make it work.</span><p><span>const</span> focus = [<b>'build'</b>, <b>'learn'</b>, <b>'ship'</b>];</p></div>
+          <div class="board-project"><span class="project-mini-icon">F</span><div><span class="mono">LATEST PROJECT</span><strong>FedHealth</strong><small>Federated learning for diabetes research</small></div><a href="https://github.com/btw-itz-sid/FEDHealth" target="_blank" rel="noopener" aria-label="View FedHealth source code">GitHub</a></div>
         </div>
-
-        <ol class="timeline">
-          <li class="role reveal">
-            <div class="company-badge" aria-hidden="true">R</div>
-            <div class="role-body">
-              <div class="role-head">
-                <h3>Intern <span class="at">@ Repeat AI</span></h3>
-                <span class="role-date">Jul 2026 — Present</span>
-              </div>
-              <p class="role-sub">B2B procurement app for restaurants and cloud kitchens</p>
-              <ul class="bullets">
-                <li>Main contributor to the buyer and vendor apps (React Native, TypeScript, Node.js) with
-                  <strong>70+ commits and 6 merged PRs</strong>.</li>
-                <li>Built the WhatsApp ordering bot: PAN registration, voice replies, cart reconciliation, UPI payments
-                  and delivery notifications.</li>
-                <li>Wrote a WebSocket gateway that keeps order status, chat and driver dispatch in sync between the buyer
-                  and vendor apps.</li>
-                <li>Parsed vendor rate cards from photos and PDFs into inventory using Mistral OCR, with Gemini as
-                  fallback.</li>
-                <li>Closed checkout launch blockers: server-side price recalculation so the client can't tamper with
-                  totals, plus token refresh, phone OTP validation and role guards.</li>
-                <li>Wrote the technical architecture (knowledge layer, negotiation engine) and worked with the founders
-                  on MVP scope and vendor onboarding.</li>
-              </ul>
-              <ul class="tags">
-                <li>React Native</li><li>TypeScript</li><li>Node.js</li><li>WebSockets</li><li>Mistral OCR</li><li>Gemini</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="role role-compact reveal">
-            <div class="company-badge" aria-hidden="true">G</div>
-            <div class="role-body">
-              <div class="role-head">
-                <h3>Student Intern <span class="at">@ EduSkills Foundation</span></h3>
-                <span class="role-date">Jul — Sep 2025</span>
-              </div>
-              <p class="role-sub">Google for Developers · Remote</p>
-              <ul class="bullets">
-                <li>Completed the Google AI/ML curriculum and built projects on Google Cloud AI services through REST APIs.</li>
-              </ul>
-            </div>
-          </li>
-
-          <li class="role role-compact reveal">
-            <div class="company-badge" aria-hidden="true">C</div>
-            <div class="role-body">
-              <div class="role-head">
-                <h3>Student Intern <span class="at">@ CSRBOX</span></h3>
-                <span class="role-date">Jul — Aug 2025</span>
-              </div>
-              <p class="role-sub">Remote</p>
-              <ul class="bullets">
-                <li>Worked on AI-driven research tasks for NGO projects.</li>
-              </ul>
-            </div>
-          </li>
-        </ol>
-      </div>
+      </aside>
     </section>
-
-    <section class="section section-alt" id="projects">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Selected work</p>
-          <h2 class="section-title">Things I’ve built.</h2>
-          <p class="section-lead">Three products with boring constraints that matter: tax totals that reconcile, interview
-            practice with a rubric, and prompts that should not jailbreak the model.</p>
-        </div>
-
-        <article class="project project-featured reveal">
-          <div class="project-visual" aria-hidden="true">
-            <div class="visual-panel">
-              <div class="visual-mark">₹</div>
-              <p class="visual-kicker">Live · khata-gst.vercel.app</p>
-              <p class="visual-title">Bill photo → filing pack</p>
-              <p class="visual-line">scan · integer paise · GSTR-1 / 3B</p>
-              <div class="visual-meta">
-                <span>React</span>
-                <span>Fastify</span>
-                <span>Neon</span>
-              </div>
-            </div>
-          </div>
-          <div class="project-body">
-            <header class="project-head">
-              <div>
-                <p class="project-kicker">Mar 2026 — Present · Live</p>
-                <h3>KhataGST</h3>
-                <p class="project-tagline">GST books, ITC checks, and return prep for Indian MSMEs</p>
-              </div>
-              <div class="project-links">
-                <a class="project-link" href="https://khata-gst.vercel.app" target="_blank" rel="noopener">
-                  Live
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg>
-                </a>
-                <a class="project-link" href="https://github.com/btw-itz-sid/KhataGST" target="_blank" rel="noopener">
-                  GitHub
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg>
-                </a>
-              </div>
-            </header>
-            <ul class="bullets">
-              <li>Upload a bill photo — Gemini extracts GSTIN, line items, and tax split; client + server both validate before save.</li>
-              <li>GSTR-1 / GSTR-3B math runs in plain TypeScript on <strong>integer paise</strong> (no float drift), then Excel export.</li>
-              <li>AI CA answers cite CGST sections (16, 17(5), 50) and Rules 88A / 86B instead of guessing.</li>
-              <li>Low-confidence scans open a review form — never invent an invoice.</li>
-            </ul>
-            <ul class="tags">
-              <li>React</li><li>TypeScript</li><li>Fastify</li><li>PostgreSQL</li><li>Gemini API</li><li>Render / Vercel</li>
-            </ul>
-            <a class="case-link" href="projects/khatagst/">
-              Read the case study
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6" /></svg>
-            </a>
-          </div>
+    <div class="container"><div class="proof-strip"><p><strong>70+</strong><span>internship commits</span></p><p><strong>6</strong><span>merged PRs at Repeat AI</span></p><p><strong>2</strong><span>live project demos</span></p><a href="https://github.com/btw-itz-sid" target="_blank" rel="noopener">Find me on <strong>GitHub</strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 8 5 12l4 4m6-8 4 4-4 4"/></svg></a></div></div>
+    <section class="section container" id="projects">
+      <div class="section-head"><div><p class="eyebrow">SELECTED WORK</p><h2>Built to do <em>something.</em></h2></div><p>Real workflows. Thoughtful engineering.<br>And code you can explore.</p></div>
+      <div class="work-toolbar"><div class="filters" role="group" aria-label="Filter projects"><button type="button" class="filter active" data-filter="all" aria-pressed="true">All work <span>6</span></button><button type="button" class="filter" data-filter="deployed" aria-pressed="false">Live demos <span>2</span></button><button type="button" class="filter" data-filter="systems" aria-pressed="false">Systems &amp; security <span>3</span></button></div><span class="mono work-year">2026 COLLECTION</span></div>
+      <p class="sr-only" id="filterStatus" role="status" aria-live="polite">Showing all 6 projects.</p>
+      <div class="work-grid">
+        <article class="project-card featured" data-category="deployed">
+          <div class="project-art fed-art" aria-hidden="true"><div class="art-label">FEDHEALTH <span>RESEARCH PLATFORM</span></div><div class="federation"><div class="hospital h-one">HOSPITAL A<span>Local training</span></div><div class="hospital h-two">HOSPITAL B<span>Local training</span></div><div class="federation-core"><span>✳</span>FedAvg<small>Shared model</small></div><div class="hospital h-three">HOSPITAL C<span>Local training</span></div><div class="hospital h-four">HOSPITAL D<span>Local training</span></div><svg class="federation-lines" viewBox="0 0 500 200"><path d="M100 45 250 100 400 45M100 155 250 100 400 155"/></svg></div><div class="art-bottom"><span>LOCAL DATA</span><span>SHARED MODEL UPDATES</span></div></div>
+          <div class="project-content"><div class="project-meta"><span>APPLIED ML / FULL STACK</span><span class="demo-badge">Deployed demo</span></div><h3>FedHealth</h3><p class="project-tagline">Collaborative learning. Independent data.</p><p>A diabetes research prototype with four independent Python hospital clients. Local training feeds a sample-weighted FedAvg coordinator, with experiment tracking, a model registry, and research assessments.</p><ul class="tags"><li>React</li><li>NestJS</li><li>FastAPI</li><li>Python</li><li>PostgreSQL</li></ul><div class="project-actions"><a class="btn btn-small" href="https://fedhealth-demo.onrender.com/" target="_blank" rel="noopener" aria-label="Open FedHealth live demo">Open demo</a><a class="text-link" href="https://github.com/btw-itz-sid/FEDHealth" target="_blank" rel="noopener" aria-label="View FedHealth source">Source code</a></div><p class="project-note">Research prototype · Render may take a minute to wake.</p></div>
         </article>
-
-        <div class="project-grid">
-          <article class="project reveal">
-            <div class="project-visual" aria-hidden="true">
-              <div class="visual-panel">
-                <div class="visual-mark">?</div>
-                <p class="visual-kicker">Practice loop</p>
-                <p class="visual-title">Resume → questions</p>
-                <p class="visual-line">score · JD fit · rubric feedback</p>
-                <div class="visual-meta">
-                  <span>Next.js</span>
-                  <span>Express</span>
-                </div>
-              </div>
-            </div>
-            <div class="project-body">
-              <header class="project-head">
-                <div>
-                  <h3>Smart Interview Assistant</h3>
-                  <p class="project-tagline">Resume analysis and mock interviews</p>
-                </div>
-                <a class="project-link" href="https://github.com/btw-itz-sid/smart-interview-assistant" target="_blank" rel="noopener">
-                  GitHub
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg>
-                </a>
-              </header>
-              <ul class="bullets">
-                <li>Scores a resume on keywords, quantified results, formatting, and role fit.</li>
-                <li>Builds mock questions from a job description and grades answers against a simple rubric.</li>
-              </ul>
-              <ul class="tags">
-                <li>Next.js</li><li>TypeScript</li><li>Node.js</li><li>Express</li><li>Recharts</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="project reveal">
-            <div class="project-visual" aria-hidden="true">
-              <div class="visual-panel">
-                <div class="visual-mark">∅</div>
-                <p class="visual-kicker">LLM firewall</p>
-                <p class="visual-title">Allow · flag · block</p>
-                <p class="visual-line">normalize → heuristics → risk score</p>
-                <div class="visual-meta">
-                  <span>Node.js</span>
-                  <span>OWASP LLM</span>
-                </div>
-              </div>
-            </div>
-            <div class="project-body">
-              <header class="project-head">
-                <div>
-                  <h3>PromptGuard AI</h3>
-                  <p class="project-tagline">Prompt injection firewall for LLM apps</p>
-                </div>
-                <a class="project-link" href="https://github.com/btw-itz-sid/promptguard-ai" target="_blank" rel="noopener">
-                  GitHub
-                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" /></svg>
-                </a>
-              </header>
-              <ul class="bullets">
-                <li>Proxy in front of the model: normalize text, run regex heuristics, score risk, then allow / flag / block.</li>
-                <li>Covers injection, system-prompt leaks, and jailbreak patterns from the OWASP LLM Top 10, with an audit log.</li>
-              </ul>
-              <ul class="tags">
-                <li>Node.js</li><li>Express</li><li>TypeScript</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-
-        <a class="more-link" href="https://github.com/btw-itz-sid?tab=repositories" target="_blank" rel="noopener">
-          More on GitHub
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6l6 6-6 6" /></svg>
-        </a>
+        <article class="project-card" data-category="deployed">
+          <div class="project-art gst-art" aria-hidden="true"><div class="art-label">KHATAGST <span>BOOKKEEPING, SIMPLIFIED</span></div><div class="invoice-scene"><div class="invoice-paper"><span>INVOICE</span><div class="paper-heading">From a bill…</div><i></i><i></i><i></i><div class="paper-total">₹ <span>Integer paise</span></div></div><div class="gst-result"><span class="result-icon">✓</span><strong>…to clearer books.</strong><span>Extract &amp; review</span><span>Reconcile purchases</span><span>Prepare returns</span></div></div><div class="art-bottom"><span>GEMINI VISION</span><span>DETERMINISTIC TAX MATH</span></div></div>
+          <div class="project-content"><div class="project-meta"><span>FINTECH / SAAS</span><span class="demo-badge">Deployed demo</span></div><h3>KhataGST</h3><p class="project-tagline">Less invoice chaos. More clarity.</p><p>AI-assisted invoice capture, ITC review, and purchase reconciliation for Indian small businesses. GSTR-1 and GSTR-3B preparation uses integer-paise calculations, with Excel and CSV exports.</p><ul class="tags"><li>React</li><li>TypeScript</li><li>Fastify</li><li>pgvector</li><li>Gemini</li></ul><div class="project-actions"><a class="btn btn-small" href="https://khata-gst.vercel.app/" target="_blank" rel="noopener" aria-label="Open KhataGST live demo">Open demo</a><a class="text-link" href="https://github.com/btw-itz-sid/KhataGST" target="_blank" rel="noopener" aria-label="View KhataGST source">Source code</a><a class="text-link" href="projects/khatagst/">Case study</a></div><p class="project-note">Return preparation and exports; direct GSTN filing is outside its scope.</p></div>
+        </article>
+        <article class="project-card" data-category="source">
+          <div class="project-art interview-art" aria-hidden="true"><div class="art-label">SMART INTERVIEW <span>PRACTICE WITH PURPOSE</span></div><div class="interview-scene"><div class="question-label"><span>✳</span> YOUR NEXT PRACTICE SESSION</div><p>“Walk me through<br>a technical decision.”</p><div class="interview-steps"><span>Practice</span><i></i><span>Feedback</span><i></i><span>Progress</span></div><div class="audio-wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="art-bottom"><span>RESUME TO INTERVIEW</span><span>PERSONALIZED FEEDBACK</span></div></div>
+          <div class="project-content"><div class="project-meta"><span>APPLIED AI / CAREER TOOLS</span><span class="source-badge">Source available</span></div><h3>Smart Interview Assistant</h3><p class="project-tagline">A better way to prepare for the next round.</p><p>Resume analysis and job-specific mock interviews with rubric-based answer feedback. Track preparation with topic analytics, interview reports, and a readiness dashboard.</p><ul class="tags"><li>React + Vite</li><li>Express</li><li>Prisma</li><li>OpenAI</li><li>PostgreSQL</li></ul><div class="project-actions"><a class="text-link" href="https://github.com/btw-itz-sid/smart-interview-assistant" target="_blank" rel="noopener" aria-label="View Smart Interview Assistant source">Source code</a></div><p class="project-note">Demo temporarily unavailable. Explore the code on GitHub.</p></div>
+        </article>
       </div>
-    </section>
-
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Skills</p>
-          <h2 class="section-title">What I work with.</h2>
-        </div>
-        <dl class="skill-list">
-          <div class="skill-row reveal">
-            <dt>Languages</dt>
-            <dd>TypeScript, JavaScript, Python, Java, SQL</dd>
-          </div>
-          <div class="skill-row reveal">
-            <dt>Frontend</dt>
-            <dd>React, Next.js, React Native, Tailwind CSS, HTML, CSS</dd>
-          </div>
-          <div class="skill-row reveal">
-            <dt>Backend</dt>
-            <dd>Node.js, Fastify, Express, REST APIs, WebSockets, JWT &amp; OTP auth</dd>
-          </div>
-          <div class="skill-row reveal">
-            <dt>Data</dt>
-            <dd>PostgreSQL, pgvector, Prisma, Supabase</dd>
-          </div>
-          <div class="skill-row reveal">
-            <dt>AI</dt>
-            <dd>Gemini &amp; OpenAI APIs, RAG, structured extraction, prompt design, Ollama, LangChain</dd>
-          </div>
-          <div class="skill-row reveal">
-            <dt>Tools</dt>
-            <dd>Git, GitHub Actions, Docker, Railway, Vercel, AWS S3</dd>
-          </div>
-        </dl>
+      <div class="systems-grid">
+        <article class="system-card" data-category="systems"><span class="system-icon">{ }</span><p class="eyebrow">BACKEND SYSTEMS</p><h3>Newtonite Ops</h3><p>An operations workflow with atomic claims, optimistic locking, resource-level permissions, and a transactional outbox.</p><ul class="tags"><li>Next.js</li><li>PostgreSQL</li><li>Docker</li></ul><a class="text-link" href="https://github.com/btw-itz-sid/newtonite-ops-23131012181" target="_blank" rel="noopener">Explore repository</a></article>
+        <article class="system-card" data-category="systems"><span class="system-icon">⌕</span><p class="eyebrow">SECURITY INVESTIGATION</p><h3>SentinelX</h3><p>A SOC investigation prototype connecting telemetry, evidence, and AI reasoning, with a human review boundary for containment actions.</p><ul class="tags"><li>React</li><li>FastAPI</li><li>Gemini</li></ul><a class="text-link" href="https://github.com/btw-itz-sid/SenitelX-SOC-Analyst" target="_blank" rel="noopener">Explore repository</a></article>
+        <article class="system-card" data-category="systems"><span class="system-icon">▧</span><p class="eyebrow">LLM SECURITY</p><h3>PromptGuard AI</h3><p>A prompt injection firewall with input normalization, configurable detection rules, risk scoring, and an audit dashboard.</p><ul class="tags"><li>Node.js</li><li>Express</li><li>JavaScript</li></ul><a class="text-link" href="https://github.com/btw-itz-sid/promptguard-ai" target="_blank" rel="noopener">Explore repository</a></article>
       </div>
+      <div class="projects-bottom"><p>More experiments, commits, and things in progress.</p><a href="https://github.com/btw-itz-sid?tab=repositories" target="_blank" rel="noopener" class="text-link">All repositories on GitHub</a></div>
     </section>
-
-    <section class="section section-alt" id="education">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">About</p>
-          <h2 class="section-title">Education &amp; a few marks on the way.</h2>
-        </div>
-
-        <div class="edu reveal">
-          <div class="company-badge" aria-hidden="true">G</div>
-          <div class="edu-text">
-            <h3>Galgotias University, Greater Noida</h3>
-            <p>B.Tech, Computer Science &amp; Engineering</p>
-          </div>
-          <span class="role-date">Oct 2023 — Jun 2027</span>
-        </div>
-
-        <ul class="achievements">
-          <li class="reveal">
-            <span class="ach-stat">87%</span>
-            <h4>Smart India Hackathon 2025</h4>
-            <p>Qualifier. Cattle breed recognition with a CNN.</p>
-          </li>
-          <li class="reveal">
-            <span class="ach-stat">R2</span>
-            <h4>HackWithInfy 2025</h4>
-            <p>Qualified for Round 2.</p>
-          </li>
-          <li class="reveal">
-            <span class="ach-stat">150+</span>
-            <h4>LeetCode in Java</h4>
-            <p>DP, graphs, trees, sliding window.
-              <a href="https://leetcode.com/u/btw_itzz_sid_/" target="_blank" rel="noopener">Profile</a></p>
-          </li>
-          <li class="reveal">
-            <span class="ach-stat">GDG</span>
-            <h4>Google AI/ML Internship</h4>
-            <p>Google Developer Groups, Aug 2025.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section" id="contact">
-      <div class="container">
-        <div class="contact-card">
-          <p class="eyebrow">Contact</p>
-          <h2 class="section-title">Let’s work together.</h2>
-          <p class="contact-lead">I'm looking for full-time software engineering roles starting 2027. If you're hiring
-            or want to talk about something I've built, email is the fastest way to reach me.</p>
-          <a class="contact-email" href="mailto:siddharthraj600@gmail.com">siddharthraj600@gmail.com</a>
-          <div class="hero-actions">
-            <a href="Siddharth_Kumar_Bhagat_Resume.pdf" class="btn btn-primary" target="_blank" rel="noopener">View resume</a>
-            <a href="https://www.linkedin.com/in/siddharth-kumar-bhagat" class="btn btn-ghost" target="_blank" rel="noopener">LinkedIn</a>
-            <a href="https://github.com/btw-itz-sid" class="btn btn-ghost" target="_blank" rel="noopener">GitHub</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
+    <section class="section experience-section" id="experience"><div class="container experience-layout"><div class="experience-intro"><p class="eyebrow">EXPERIENCE</p><h2>Learning by <br><em>shipping.</em></h2><p>Working across interfaces, integrations, and the backend details that hold a product together.</p><div class="experience-metric"><strong>70+ <span>commits</span></strong><p>6 merged pull requests at Repeat AI</p></div></div><div class="timeline">
+      <article class="role"><div class="role-top"><span class="company-badge">R</span><div><h3>Repeat AI</h3><p>Full-stack Development Intern</p></div><span class="role-date">Jul – 11 Sep 2026</span></div><p class="role-context">B2B procurement for restaurants and cloud kitchens.</p><ul class="bullets"><li>Contributed to buyer and vendor apps with React Native, TypeScript, and Node.js.</li><li>Built WhatsApp ordering workflows covering registration, voice replies, cart reconciliation, UPI payments, and delivery notifications.</li><li>Developed a WebSocket gateway for order updates, chat, and driver dispatch; integrated Mistral OCR with Gemini fallback for vendor rate cards.</li><li>Resolved checkout blockers through server-side price validation, token refresh, OTP validation, and role guards.</li></ul><ul class="tags"><li>React Native</li><li>TypeScript</li><li>WebSockets</li><li>OCR</li></ul></article>
+      <article class="role compact-role"><div class="role-top"><span class="company-badge">G</span><div><h3>EduSkills Foundation</h3><p>Student Intern · Google for Developers</p></div><span class="role-date">Jul – Sep 2025</span></div><p>Completed the Google AI/ML curriculum and built projects with Google Cloud AI services through REST APIs.</p></article>
+      <article class="role compact-role"><div class="role-top"><span class="company-badge">C</span><div><h3>CSRBOX</h3><p>Student Intern · Remote</p></div><span class="role-date">Jul – Aug 2025</span></div><p>Supported AI-driven research tasks for NGO projects.</p></article>
+    </div></div></section>
+    <section class="section container" id="about"><div class="section-head"><div><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Always building.<br>Always <em>figuring it out.</em></h2></div><p>I like the full picture: how a product feels,<br>how its data moves, and how it gets shipped.</p></div><div class="about-grid"><div class="about-copy"><p>I'm Siddharth, a final-year Computer Science student at Galgotias University in Greater Noida. My work spans business software, applied AI, and systems that need careful engineering.</p><p>I use AI coding tools to prototype, debug, and iterate, while owning technical decisions and reviewing the code. I care about understanding what I ship.</p><a class="text-link" href="https://www.linkedin.com/in/siddharth-kumar-bhagat-a8239a282/" target="_blank" rel="noopener">More about me on LinkedIn</a><div class="education"><p class="eyebrow">EDUCATION</p><h3>B.Tech · Computer Science &amp; Engineering</h3><p>Galgotias University · Oct 2023 – Jun 2027</p><span class="cgpa">CGPA <strong>7.0 / 10</strong></span></div></div><div class="skills"><dl><div><dt>Languages</dt><dd>TypeScript, JavaScript, Python, Java, SQL</dd></div><div><dt>Frontend</dt><dd>React, Next.js, React Native, Tailwind CSS</dd></div><div><dt>Backend &amp; data</dt><dd>Node.js, NestJS, Fastify, Express, FastAPI, PostgreSQL, Prisma, pgvector</dd></div><div><dt>AI &amp; ML</dt><dd>OpenAI, Gemini, RAG, LangChain, Ollama, scikit-learn, FedAvg</dd></div><div><dt>Build &amp; deploy</dt><dd>Git, Docker, GitHub Actions, Vercel, Render, Railway, AWS S3</dd></div></dl></div></div><div class="achievements"><div><strong>150+</strong><p>LeetCode problems in Java</p><a href="https://leetcode.com/u/btw_itzz_sid_/" target="_blank" rel="noopener">View profile</a></div><div><strong>SIH '25</strong><p>Smart India Hackathon qualifier</p><span>CNN cattle breed recognition · 87% accuracy</span></div><div><strong>AI / ML</strong><p>Google virtual internship</p><span>Google Developer Groups · August 2025</span></div></div></section>
+    <section class="container contact-section" id="contact"><div class="contact-card"><div><p class="eyebrow">HAVE SOMETHING IN MIND?</p><h2>Let's build<br>something <em>useful.</em></h2><p>I'm looking for software engineering opportunities starting in 2027.<br>Hiring, collaborating, or just talking tech? My inbox is open.</p><a class="contact-email" href="mailto:siddharthraj600@gmail.com">siddharthraj600@gmail.com</a><div class="contact-actions"><a class="btn btn-primary" href="mailto:siddharthraj600@gmail.com">Let's talk</a><button class="btn btn-outline" id="copyEmail" type="button">Copy email</button><span id="copyStatus" role="status" aria-live="polite"></span></div></div><div class="contact-monogram" aria-hidden="true">s<span>.</span></div></div></section>
   </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© <span id="year">2026</span> Siddharth Kumar Bhagat</p>
-      <a href="#top">Back to top ↑</a>
-    </div>
-  </footer>
-
+  <footer class="container footer"><p>© <span id="year">2026</span> Siddharth Kumar Bhagat</p><div><a href="https://github.com/btw-itz-sid" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/siddharth-kumar-bhagat-a8239a282/" target="_blank" rel="noopener">LinkedIn</a><a href="Siddharth_Kumar_Bhagat_Resume_CGPA.pdf" target="_blank" rel="noopener">Resume</a><a href="#top">Back to top</a></div></footer>
   <script src="script.js"></script>
 </body>
-
 </html>
